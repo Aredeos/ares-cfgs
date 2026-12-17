@@ -226,12 +226,12 @@
         },
         {
             "name": "KillAura",
-            "enabled": true,
+            "enabled": false,
             "hidden": false,
             "keybind": 19,
             "hold": false,
             "Alternative name": true,
-            "Mode": 3.0,
+            "Mode": 1.0,
             "Target amount": 10.0,
             "Hit through walls": true,
             "Sort": 4.0,
@@ -324,7 +324,7 @@
             "hidden": false,
             "keybind": 0,
             "hold": false,
-            "Min health": 92.0,
+            "Min health": 99.0,
             "Delay": 0.0,
             "Wait for regeneration": false
         },
@@ -347,8 +347,8 @@
             "keybind": 44,
             "hold": false,
             "Mode": 1.0,
-            "Speed": 1.16,
-            "Speed boost": 2.0,
+            "Speed": 1.02,
+            "Speed boost": 1.0,
             "Offset": 2.0,
             "Auto jump": false,
             "Disable in inventory": false,
@@ -357,7 +357,8 @@
             "Disable while collided": false,
             "Disable while sneaking": false,
             "Stop motion on disable": false,
-            "Setback recovery": true
+            "Setback recovery": true,
+            "Timer": 1.25
         },
         {
             "name": "InvMove",
@@ -450,11 +451,11 @@
             "name": "Timer",
             "enabled": false,
             "hidden": false,
-            "keybind": 0,
+            "keybind": 44,
             "hold": false,
             "Multiplier slider": 0.0,
-            "Slider A": 1.0,
-            "Slider B": 0.0,
+            "Slider A": 1.11,
+            "Slider B": 0.69,
             "Slider C": 3.0,
             "Disable chat & menu": false,
             "Disable on teleport": false,
@@ -668,7 +669,7 @@
         },
         {
             "name": "InvManager",
-            "enabled": false,
+            "enabled": true,
             "hidden": true,
             "keybind": 23,
             "hold": false,
@@ -870,6 +871,14 @@
             "Render self": false
         },
         {
+            "name": "Hand Chams",
+            "enabled": true,
+            "hidden": false,
+            "keybind": 0,
+            "hold": false,
+            "Mode": 0.0
+        },
+        {
             "name": "Damage Tags",
             "enabled": true,
             "hidden": true,
@@ -1043,7 +1052,7 @@
         },
         {
             "name": "ESP",
-            "enabled": false,
+            "enabled": true,
             "hidden": true,
             "keybind": 0,
             "hold": false,
@@ -1066,7 +1075,7 @@
             "Health Outline Width": 0.6,
             "Health Outline Alpha": 0.6,
             "Health BG Alpha": 0.5,
-            "Chests": false,
+            "Chests": true,
             "Chest Range": 64.0,
             "Colour": 12.0,
             "Colour red": 199.0,
@@ -2218,7 +2227,7 @@
         },
         {
             "name": "Disabler",
-            "enabled": true,
+            "enabled": false,
             "hidden": true,
             "keybind": 0,
             "hold": false,
@@ -2282,7 +2291,7 @@
         },
         {
             "name": "Glint",
-            "enabled": true,
+            "enabled": false,
             "hidden": true,
             "keybind": 0,
             "hold": false,
@@ -2402,19 +2411,20 @@
             "Drop Fly Speed": 2.1,
             "Timer boost": true,
             "Timer amount": 1.5,
+            "Timer": 1.0,
             "Timer duration": 400.0,
             "Silent timer": false,
             "View bobbing": true
         },
         {
             "name": "Step",
-            "enabled": false,
+            "enabled": true,
             "hidden": false,
             "keybind": 0,
             "hold": false,
             "Mode": 0.0,
             "Height": 1.5,
-            "Smooth": true
+            "Smooth": false
         }
     ]
 }
